@@ -1,0 +1,22 @@
+# Secrets & local runtime configs
+.env
+deployment/.env
+.onyx_pipeline.json
+
+# User documents (keep empty folder placeholders)
+pptx_inbox/*
+!pptx_inbox/.gitkeep
+pdf_output/*
+!pdf_output/.gitkeep
+pptx_done/*
+!pptx_done/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
